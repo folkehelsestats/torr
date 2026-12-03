@@ -14,7 +14,8 @@ Roxygen: list(markdown = TRUE)
 Imports: 
     data.table (>= 1.17.8),
     DT,
-    htmlwidgets
+    htmlwidgets,
+    survey (>= 4.5)
 Suggests: 
     testthat (>= 3.0.0)
 Config/testthat/edition: 3

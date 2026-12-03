@@ -8,5 +8,6 @@
 
 library(testthat)
 library(torr)
+library(data.table)
 
 test_check("torr")

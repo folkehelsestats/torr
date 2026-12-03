@@ -7,7 +7,7 @@ attributes.
 ## Usage
 
 ``` r
-create_codebook(d, page = 25, save = FALSE, file = NULL)
+create_codebook(d, page = 25, save = FALSE, path = NULL, file = NULL)
 ```
 
 ## Arguments
@@ -26,10 +26,14 @@ create_codebook(d, page = 25, save = FALSE, file = NULL)
 
   Logical value. Default is FALSE
 
+- path:
+
+  Character scalar containing the path to an output file to be saved.
+
 - file:
 
-  Character scalar specifying the path and file name where the output
-  will be saved. The file name must end with `.html`.
+  Character scalar specifying the file name of the output. The file name
+  must end with `.html`.
 
 ## Value
 

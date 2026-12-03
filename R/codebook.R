@@ -8,8 +8,9 @@
 #' variables have `label` and `labels` attributes.
 #' @param page Integer. Number of rows to display per page in the interactive table. Default is 25.
 #' @param save Logical value. Default is FALSE
-#' @param file Character scalar specifying the path and file name where the
-#'   output will be saved. The file name must end with `.html`.
+#' @param path Character scalar containing the path to an output file to be saved.
+#' @param file Character scalar specifying the file name of the 
+#'   output. The file name must end with `.html`.
 #' @return A `DT::datatable` object that can be rendered in R Markdown or Shiny or a stand alone HTML file.
 #'
 #' @details
@@ -31,12 +32,16 @@
 #' create_codebook(df)
 #' }
 #' @export
-create_codebook <- function(d, page = 25, save = FALSE, file = NULL) {
+create_codebook <- function(d, page = 25, save = FALSE, path = NULL, file = NULL) {
   df <- extract_attr(d)
 
+  if (is.null(file))
+    file = paste0(deparse(substitute(d)), ".html")
+  
   if (!is.null(path)){
     assert_parent_dir_exists(path)
     save = TRUE
+    file = file.path(path, file)
   } else {
     file = paste0(deparse(substitute(d)), ".html")
   }

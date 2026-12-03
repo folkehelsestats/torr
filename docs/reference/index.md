@@ -2,6 +2,9 @@
 
 ## All functions
 
+- [`calc_percentage()`](https://github.com/folkehelsestats/torr/reference/calc_percentage.md)
+  : Weighted Percentages by Group (survey-based)
+
 - [`calc_prevalence()`](https://github.com/folkehelsestats/torr/reference/calc_prevalence.md)
   : Calculate prevalence, confidence intervals, significance tests and
   trend
